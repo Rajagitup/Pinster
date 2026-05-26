@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pinvault — Pinterest-Inspired Full Stack App
 
 A full-stack image-sharing platform built with React, Node.js, Express, and PostgreSQL.
@@ -202,3 +203,6 @@ saved_posts — id, post_id, user_id (unique pair)
 ## License
 
 MIT
+=======
+# Pinster
+>>>>>>> a62b95537096ef8ac041b446030b7739570944d2
